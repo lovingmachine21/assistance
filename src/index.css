@@ -1,0 +1,9 @@
+@import 'tailwindcss';
+
+span {
+  color: #ffffff
+}
+
+body {
+  background-color: #1a1a1a;
+}
